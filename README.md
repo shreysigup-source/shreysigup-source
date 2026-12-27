@@ -1,6 +1,7 @@
+
 <div align="center">
 
-# Hey, I'm Shreysi Gupta 👋
+# Hey, I'm Shreysi Gupta
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Data+Science+%26+Analytics+Enthusiast;Building+Ideas+Into+Intelligent+Systems" alt="Typing SVG" />
 
@@ -15,17 +16,17 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Computer Science undergraduate at **Jaypee Institute of Information Technology (JIIT), Noida**.
-- 🤖 Interested in **Artificial Intelligence, Machine Learning, and Data Science**.
-- 📊 Exploring data-driven problem solving, intelligent applications, and analytics.
-- 🧠 Learning and building with **LLMs, RAG pipelines, and AI-powered systems**.
-- 🛠️ I enjoy turning ideas into practical projects and continuously exploring new technologies.
+- Computer Science undergraduate at **Jaypee Institute of Information Technology (JIIT), Noida**.
+- Interested in **Artificial Intelligence, Machine Learning, and Data Science**.
+- Exploring data-driven problem solving, intelligent applications, and analytics.
+- Learning and building with **LLMs, RAG pipelines, and AI-powered systems**.
+- I enjoy turning ideas into practical projects and continuously exploring new technologies.
 
 ---
 
-## ⚡ Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -50,7 +51,7 @@
 
 ---
 
-## 🚀 Projects
+## Projects
 
 | Project | Description |
 | :--- | :--- |
@@ -66,7 +67,7 @@
 
 ---
 
-## 📊 GitHub Languages
+## GitHub Languages
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreysigup-source&layout=compact&theme=tokyonight&hide_border=true&title_color=00F7FF&text_color=FFFFFF&bg_color=0D1117" alt="Most used languages" />
@@ -74,7 +75,7 @@
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 <div align="center">
 
